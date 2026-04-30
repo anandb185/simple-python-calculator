@@ -44,7 +44,10 @@ def main():
         print("Result:", divide(num1, num2))
     else:
         print("Invalid choice")
+        return
 
+    print("Result:", result)
+    print("Calculation complete.")
 
 if __name__ == "__main__":
     main()
