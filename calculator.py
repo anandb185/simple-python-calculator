@@ -18,6 +18,7 @@ def divide(a, b):
 
 def main():
     print("Simple Python Calculator")
+    print("This calculator calculates.")
     print("Choose an operation:")
     print("1. Add")
     print("2. Subtract")
